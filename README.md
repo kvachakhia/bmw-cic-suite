@@ -2,7 +2,7 @@
 
 **English** · [ქართული](README.ka.md)
 
-One free USB stick that installs the [CIC Plugin Framework (CFW)](https://github.com/josemalm32/cic-plugin-framework) 0.12.0 together with modified builds of three apps by josemalm32:
+One free USB flash drive that installs the [CIC Plugin Framework (CFW)](https://github.com/josemalm32/cic-plugin-framework) 0.12.0 together with modified builds of three apps by josemalm32:
 
 - **Live Monitor**: live engine data with graphic layouts ([cic-live-monitor](https://github.com/josemalm32/cic-live-monitor))
 - **Fault memory**: reads and clears the fault memory of all control units ([cic-bmw-diagnostics](https://github.com/josemalm32/cic-bmw-diagnostics))
@@ -12,8 +12,8 @@ The menus stay the same as in the original apps. The changes are the visuals, Ru
 
 Everything here is **free and non-commercial**. Do not sell it. See [License](#license).
 
-> **CarPlay is not included.** This suite does not install, change or remove CarPlay. On the test car, an
-> already installed CarPlay plugin keeps working alongside CFW.
+> **CarPlay is not included.** For wired CarPlay on the CIC, see [bmw-cic-carplay](https://github.com/dommett/bmw-cic-carplay). It is a separate install.
+> This suite does not install, change or remove CarPlay. On the test car, CarPlay keeps working alongside CFW.
 
 > **Tested car:** BMW F30 2012, N20 engine, CIC HIGH (1280x480). Most features should work on other CIC cars, but
 > features marked *F30 N20* use values found on that car and may not work on others.
@@ -23,8 +23,8 @@ Everything here is **free and non-commercial**. Do not sell it. See [License](#l
 ## Quick install (3 steps)
 
 1. **Download** [CFW-0.12.0-CIC-Suite-usb.zip](https://github.com/kvachakhia/bmw-cic-suite/releases/latest/download/CFW-0.12.0-CIC-Suite-usb.zip) and **extract it** (right click → *Extract All*).
-2. **Copy everything** from the extracted folder onto an **empty FAT32 USB stick**, straight onto the stick, not into a folder. The stick must show `CFW`, `plugins` and `NOTICES`.
-3. Start the car, wait until the CIC has booted, and **plug in the stick**. The CIC installs everything and restarts by itself. Done: open **Vehicle Info**.
+2. **Copy everything** from the extracted folder onto an **empty FAT32 USB flash drive**, straight onto the drive, not into a folder. The drive must show `CFW`, `plugins` and `NOTICES`.
+3. Start the car, wait until the CIC has booted, and **plug in the flash drive**. The CIC installs everything and restarts by itself. Done: open **Vehicle Info**.
 
 The details and troubleshooting are below.
 
@@ -41,7 +41,7 @@ The details and troubleshooting are below.
 
 | Feature | Status |
 |---|---|
-| One USB stick installs CFW + all apps, then restarts the CIC | ✅ |
+| One USB flash drive installs CFW + all apps, then restarts the CIC | ✅ |
 | Apps appear in **Vehicle Info** | ✅ |
 | xDrive no longer blocks the diagnosis service (autostart turned off) | ✅ |
 
@@ -77,10 +77,7 @@ The details and troubleshooting are below.
 
 All layouts are chosen in **Live Monitor → Settings → Layout**. There are no separate menu entries.
 
-### Known limits
-
-| Item | Status |
-|---|---|
+---|---|
 | Showing data in the instrument cluster (KOMBI) | ❌ CFW apps can only read the car and draw on the CIC screen. There is no way to write to the cluster. |
 | CarPlay navigation arrows in the cluster | ❌ Same reason. The arrows also go to the CarPlay plugin, not to these apps. |
 | Reading values from the cluster (KOMBI) | ❌ On the test car it does not answer through CFW. |
@@ -92,39 +89,39 @@ All layouts are chosen in **Live Monitor → Settings → Layout**. There are no
 
 ## Installation
 
-You need a USB stick formatted as **FAT32**. 8 GB is plenty.
+You need a USB flash drive formatted as **FAT32**. 8 GB is plenty.
 
-1. **Empty the stick completely.** Old files block the install. Watch out especially for `CFW\logs_only`, `CFW\uninstall` and `CFW\uninstall_apps`.
-2. Download [`CFW-0.12.0-CIC-Suite-usb.zip`](https://github.com/kvachakhia/bmw-cic-suite/releases/latest/download/CFW-0.12.0-CIC-Suite-usb.zip) and **extract it to the root of the stick**. The root must contain `CFW\`, `plugins\` and `NOTICES\`, not a sub-folder.
+1. **Empty the flash drive completely.** Old files block the install. Watch out especially for `CFW\logs_only`, `CFW\uninstall` and `CFW\uninstall_apps`.
+2. Download [`CFW-0.12.0-CIC-Suite-usb.zip`](https://github.com/kvachakhia/bmw-cic-suite/releases/latest/download/CFW-0.12.0-CIC-Suite-usb.zip) and **extract it to the root of the flash drive**. The root must contain `CFW\`, `plugins\` and `NOTICES\`, not a sub-folder.
 3. Start the car (engine running is best) and wait until the CIC has fully booted.
-4. Plug in the stick. The CIC installs everything and **restarts by itself**. This can take a few minutes.
+4. Plug in the flash drive. The CIC installs everything and **restarts by itself**. This can take a few minutes.
 5. After the restart, open **Vehicle Info** → **Fault memory**, **BMW CIC Live Monitor** or **xDrive**.
-6. Remove the stick. The apps stay installed.
+6. Remove the flash drive. The apps stay installed.
 
-The stick writes a report to `CFWINSTALL.TXT` on the stick.
+The flash drive writes a report to `CFWINSTALL.TXT` on the flash drive.
 
 ### If nothing happens
 
 - **"ALREADY UP TO DATE"** means the same versions are already installed. Nothing is wrong.
-- If you removed an app in Settings, the stick will **not** reinstall it. Reinstall it from
+- If you removed an app in Settings, the flash drive will **not** reinstall it. Reinstall it from
   **Settings → CFW → Install and manage apps**.
-- If the stick still has old flag files in `CFW\`, delete them and try again.
+- If the flash drive still has old flag files in `CFW\`, delete them and try again.
 
 ### Updating from an older version of this suite
 
-Extract the new ZIP over an emptied stick and plug it in, the same way as above.
+Extract the new ZIP over an emptied flash drive and plug it in, the same way as above.
 
 If you installed an earlier test version, remove these entries once in **Settings → CFW → Install and manage apps**: **Health**, **Temperatures**, **G-Force** and **N20 Probe**. They are no longer needed, because their screens are now layouts inside Live Monitor.
 
 ### Uninstall
 
 - **One app:** Settings → CFW → Install and manage apps.
-- **All apps:** put an empty file named `uninstall_apps` into the `CFW\` folder of the stick and plug it in.
-- **CFW itself:** put an empty file named `uninstall` into the `CFW\` folder of the stick and plug it in.
+- **All apps:** put an empty file named `uninstall_apps` into the `CFW\` folder of the flash drive and plug it in.
+- **CFW itself:** put an empty file named `uninstall` into the `CFW\` folder of the flash drive and plug it in.
 
 ### Getting logs for a bug report
 
-Put an empty file named `logs_only` into the `CFW\` folder of the stick and plug it in. Then open the apps once, so that they write their logs. The logs go to `CFWLOGS\` on the stick. Attach that folder to your issue.
+Put an empty file named `logs_only` into the `CFW\` folder of the flash drive and plug it in. Then open the apps once, so that they write their logs. The logs go to `CFWLOGS\` on the flash drive. Attach that folder to your issue.
 
 ---
 
@@ -149,24 +146,8 @@ Put an empty file named `logs_only` into the `CFW\` folder of the stick and plug
 | File | What is in it |
 |---|---|
 | [Releases](https://github.com/kvachakhia/bmw-cic-suite/releases) | The ready USB installer ZIP |
-| `CIC-Suite-source.zip` | Modified source: Live Monitor (0.9.1 → 0.9.14), BMW Diagnostics (0.5.0 → 0.5.4), the changed `plugin.ini` of xDrive (0.8.2 → 0.8.3), `make_installer.py` and the tools that made the Russian fault texts |
 | `LICENSE.md`, `NOTICE.md` | License and required notices |
 | `CHANGES.txt` | What was changed in each app |
-
-## Building
-
-Unpack `CIC-Suite-source.zip`. Each app (`apps/...`) builds with the free SH4 GCC (`gcc-sh4-linux-gnu`) and the CFW SDK (`CFW-sdk.zip` from the CFW v0.12.0 release):
-
-```sh
-export CFW_SDK=/path/to/sdk
-python3 tools/build.py              # app package
-python3 tools/build.py --host-test  # UI render tests on the computer (Live Monitor)
-python3 tools/run_host_tests.py     # tests (Diagnostics)
-```
-
-The installer is put together with `make_installer.py CFW-0.12.0-usb.zip notices out.zip app1.zip app2.zip ...`.
-
----
 
 ## Credits
 

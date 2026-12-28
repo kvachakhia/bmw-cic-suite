@@ -35,7 +35,6 @@ The details and troubleshooting are below.
 **Status labels:**
 - ✅ **Confirmed:** works in the test car.
 - 🟡 **Built, not yet confirmed:** passes the tests on a computer, but has not been checked in a car yet.
-- ❌ **Not possible:** cannot be done with CFW.
 
 ### Installer
 
@@ -76,14 +75,6 @@ The details and troubleshooting are below.
 | Russian language (Settings → Language) | 🟡 |
 
 All layouts are chosen in **Live Monitor → Settings → Layout**. There are no separate menu entries.
-
----|---|
-| Showing data in the instrument cluster (KOMBI) | ❌ CFW apps can only read the car and draw on the CIC screen. There is no way to write to the cluster. |
-| CarPlay navigation arrows in the cluster | ❌ Same reason. The arrows also go to the CarPlay plugin, not to these apps. |
-| Reading values from the cluster (KOMBI) | ❌ On the test car it does not answer through CFW. |
-| N20: rail pressure and boost target in Health | ❌ The N20 engine profile does not read them. Not shown. |
-| Gearbox temperature | ❌ Not available. |
-| Oil pressure | ❌ Not available. |
 
 ---
 

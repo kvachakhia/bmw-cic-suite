@@ -1,0 +1,40 @@
+This package combines the unmodified CFW 0.12.0 release (by josemalm32) with modified
+builds of BMW CIC Live Monitor, BMW Diagnostics and CIC xDrive (all by josemalm32).
+
+Live Monitor 0.9.14 (modified from 0.9.1): the graphic view uses a factory CIC look
+(blue-black background, white scales, BMW orange needles, red only at the limits,
+white/orange/red shift lights), plus a fifth Driving layout, M Performance (M stripes,
+large rev ring, boost ring, speed from the CIC navigation GPS, oil/coolant/intake temperatures), and a sixth, Overview (dashboard with a car seen from above).
+Russian language (Settings > Language: Auto / English / Russian) with Cyrillic fonts.
+0.9.9 adds three Driving layouts: Health (boost, rail or air flow, lambda as arcs of ticks with
+the target where the engine gives one, temperatures beside them), Temperatures (coolant, oil,
+intake) and G-Force (felt force from the change of GPS speed and direction, about once a second,
+with peaks). These are chosen in Settings like the other layouts (the separate Vehicle Info entries of 0.9.9-0.9.12
+are no longer shipped).
+0.9.10: the GPS speed is no longer averaged and is carried half an interval ahead, so it follows
+the car faster.
+0.9.11: the Overview shows the four tyre pressures and temperatures from the tyre pressure unit
+(RDC, 0x20, ids DCD5..DCD8), read every 10 s; found on an F30 N20, other cars may not answer.
+0.9.12: speed from the CIC's own vehicle speed (data model 231, 0.1 km/h); GPS only when it is missing.
+0.9.13: a tenth layout, 0-100: 0-60, 0-100 and 100-200 km/h timed on that speed, with the best 0-100.
+0.9.14: the Overview flashes the turn signals on the car seen from above (FEM 0x40, 22 D542, bytes 6/7,
+read every 0.3 s on the Driving page; found on an F30 N20).
+Other menus, pages and data are unchanged.
+
+BMW Diagnostics 0.5.4 (modified from 0.5.0): the entry is called Fault memory and opens on a
+full-screen board of six groups (drivetrain, chassis, safety, body, comfort, infotainment) with
+their faults and how many are present now, plus Read again, Clear all faults and all units;
+the BMW list is unchanged behind it (BACK). 0.5.3: the units of a group, their faults and Clear all
+open full screen in the same look. 0.5.4: opening the entry again shows the board again. Russian menus (Language row at the end
+of the main list) and Russian fault texts for the most common F-series units
+(N20 DME fully, other units partly); untranslated texts stay in the original German.
+
+Licensed under the PolyForm Noncommercial License 1.0.0; see each folder here.
+Noncommercial use only. Commercial use requires a separate licence from josemalm32.
+
+CIC xDrive 0.8.3 (modified from 0.8.2): plugin.ini only, autostart=0, so it no longer
+opens a diagnosis session at boot. The binary is unchanged.
+
+N20 Probe 0.3.0 (new, read-only): looks for the turn signal values of the F30 (FEM) and for the
+speed (KOMBI, FEM, while driving) and writes them to CFW_DATA/n20-probe on the USB stick. Can be removed
+in Settings > CFW > Install and manage apps once it has run.

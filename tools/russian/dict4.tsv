@@ -1,0 +1,361 @@
+Botschaftsfehler	ошибка сообщения
+Timeout	тайм-аут
+Ungultig	недействительно
+Undefiniert	не определено
+Empfanger KOMBI	получатель KOMBI
+Alive	Alive
+Checksumme	контрольная сумма
+K-CAN Botschaft	сообщение K-CAN
+Signal ungultig	сигнал недействителен
+CAN-Botschaft	сообщение CAN
+Radmoment Antrieb #	момент привода на колёсах #
+Qualifier	квалификатор
+SBS Funktion	функция SBS
+nicht aktuell	не актуально
+Raddrehzahlsensor	датчик скорости колеса
+LDM Funktion	функция LDM
+Codierung	кодирование
+Elektrische Lenksaulenverriegelung	электроблокировка рулевой колонки
+Anzeige Checkcontrol Fahrdynamik #	индикация Check-Control динамики #
+Treiber-Modul Scheinwerfer	модуль драйвера фар
+Daten Antriebsstrang #	данные трансмиссии #
+Daten Fahrspurerkennung #	данные распознавания полосы #
+Sender ICM_QL	отправитель ICM_QL
+Drucksensor	датчик давления
+Steuergerat intern	внутри блока управления
+Hohenstandssensoren	датчики уровня кузова
+Schaltzentrum Lenksaeule	переключатель на рулевой колонке
+Innenspiegel	внутреннее зеркало
+Drehmoment Kurbelwelle #	момент на коленвалу #
+Kurzschluss Masse	КЗ на массу
+Fehlender LIN-Slave	отсутствует LIN-устройство
+Winkel Fahrpedal	угол педали газа
+Vorn Rechts	спереди справа
+Hinten Links	сзади слева
+ELV-Master	ELV-мастер
+HC# Funktion	функция HC#
+Fehleramplitude zu gross	амплитуда ошибки слишком велика
+Lenkradelektronik	электроника руля
+Leitungsunterbrechung oder Kurzschluss nach Batteriespannung	обрыв цепи или КЗ на напряжение АКБ
+Dauerbetatigung	постоянное нажатие
+Keine Kommunikation	нет связи
+Aktivlenkung Funktion	функция активного рулевого управления
+Ist Quermomentenverteilung Hinterachse	фактическое распределение момента на задней оси
+Anforderung Hydraulikfunktion	запрос гидравлической функции
+Fahrzeugregler	регулятор автомобиля
+Phase #	фаза #
+LIN-Slave	LIN-устройство
+Kommunikation gestort	связь нарушена
+Querbeschleunigungssensor	датчик поперечного ускорения
+Gierratensensor	датчик скорости рыскания
+Sender DSC	отправитель DSC
+Kurzschluss nach Ubatt	КЗ на Ubatt
+Ist Lenkwinkel Fahrer	фактический угол руля
+Autosar	Autosar
+StandardCore	StandardCore
+Bremspedalwegsensor	датчик хода педали тормоза
+Multifunktions-Lenkrad	мультируль
+Aussenspiegel links	наружное зеркало левое
+Frontwischer	передний стеклоочиститель
+Ausgang Innenbeleuchtung # hat Kurzschluss	выход освещения салона #: КЗ
+Ausgang Innenbeleuchtung # defekt	выход освещения салона # неисправен
+Status Reifen	статус шин
+CRC-Fehler oder Alive	ошибка CRC или Alive
+interner Motorfehler	внутренняя ошибка мотора
+Blockierung	блокировка
+eKMV	eKMV
+Fahrdynamikschalter	переключатель режимов движения
+Modellfehler	ошибка модели
+Hinten Rechts	сзади справа
+Vorn Links	спереди слева
+Hallelement A	датчик Холла A
+Hallelement B	датчик Холла B
+Kurzschluss Batteriespannung	КЗ на напряжение АКБ
+Unplausibler Zustand	неправдоподобное состояние
+interner Defekt	внутренний дефект
+TAGE Fahrertur	TAGE двери водителя
+-seite	-сторона
+TAGE Beifahrertur	TAGE двери пассажира
+-seite hinten	-сторона сзади
+Bedieneinheit Fahrerassistenzsysteme	пульт систем помощи водителю
+Aussenspiegel rechts	наружное зеркало правое
+Falsche Variante verbaut	установлен неверный вариант
+Navigation GPS #	навигация GPS #
+Intitialisierungsfehler	ошибка инициализации
+HSR Funktion	функция HSR
+Sensor #	датчик #
+Busfehler	ошибка шины
+Sender ACSM	отправитель ACSM
+Sender DME	отправитель DME
+Taster hangt	кнопка залипла
+Kurzschluss nach Plus oder Leitungsunterbrechung	КЗ на плюс или обрыв цепи
+Innenlichteinheit	блок освещения салона
+Bedieneinheit Schaltzentrum Tur	блок кнопок двери
+Kurzschluss nach Plus oder Unterbrechung	КЗ на плюс или обрыв
+Langsbeschleunigungssensor	датчик продольного ускорения
+Status M-Drive #	статус M-Drive #
+Status Parkassistent	статус парковочного ассистента
+Status Heckspoiler BN#	статус заднего спойлера BN#
+Status Reifen RDC	статус шин RDC
+Empfanger DSC	получатель DSC
+Kombi	KOMBI
+Sender DME DDE	отправитель DME/DDE
+Schnittstelle ICM_QL	интерфейс ICM_QL
+Schnittstelle DME DDE	интерфейс DME/DDE
+Schnittstelle DME	интерфейс DME
+Schnittstelle DSC	интерфейс DSC
+Leuchtweitenregulierung	корректор фар
+Nicht erwarteter LIN-Slave	неожиданное LIN-устройство
+Steuerung Crash	управление при аварии
+Status Spurverlassenswarnsystem	статус системы предупреждения о сходе с полосы
+LCD Helligkeit Regelung	регулировка яркости LCD
+Kurzschluss nach Minus	КЗ на минус
+Geblaseendstufe	выходной каскад вентилятора отопителя
+M-Drive	M-Drive
+Signalueberwachung	контроль сигнала
+Lenkwinkel LWS Oben	угол руля LWS
+Parken Querfuhrung Koordination	парковка, координация поперечного управления
+Bedienung Wischertaster	кнопка стеклоочистителя
+Status Elektrische-Lenkung Vorderachse	статус электроусилителя передней оси
+Status Funktion PDC	статус функции PDC
+Ist Position EPS	фактическое положение EPS
+Status Lenkung Hinterachse	статус рулевого управления задней оси
+Status Lenkung Vorderachse	статус рулевого управления передней оси
+Stellanforderung Parkbremse	запрос стояночного тормоза
+Status Anzeige Fahrdynamik	статус индикации динамики
+Ist Bremsmoment Rad	фактический тормозной момент колеса
+Vorgabe Dampfer Anteil passiv	задание пассивной доли амортизатора
+Umgebung Detektion Parken	обнаружение окружения при парковке
+Plausi	проверка
+Anforderung Bremsmoment Summe	запрос суммарного тормозного момента
+Sender ICM	отправитель ICM
+Daten Bremssystem Motorsteuerung	данные тормозной системы для двигателя
+xDrive Stellglied Information	информация исполнительного механизма xDrive
+Vorgabe Parametrisierung I-Brake	задание параметров I-Brake
+Botschaft Bedarfsorientierter Service	сообщение сервиса по потребности
+Anzeige Drehzahl Antriebsstrang	индикация оборотов трансмиссии
+Lenkstock Wischer	подрулевой переключатель очистителей
+Lenkradheizung	подогрев руля
+Bremslichtschalter BLS	выключатель стоп-сигнала BLS
+Transponderspule	катушка транспондера
+Leitungsunterbrechung oder Kurzschluss nach Plus	обрыв цепи или КЗ на плюс
+Sender-Empfanger Funk	радиоприёмопередатчик
+nicht erwarteter LIN-Slave	неожиданное LIN-устройство
+Hohenstand Fahrzeug gefiltert	уровень кузова, фильтрованный
+PTC-Modul	модуль PTC
+Signalqualitat	качество сигнала
+Tracker-Spannung	напряжение трекера
+Fahrgestellnummer	VIN
+Blinken	мигание
+Status Vibration Lenkrad	статус вибрации руля
+Soll Radlenkwinkel Vorderachse Parkassistent	заданный угол колёс от парковочного ассистента
+Regensensor-Wischergeschwindigkeit	датчик дождя, скорость очистителей
+Status ARS	статус ARS
+Status Servotronic ECO	статус Servotronic ECO
+Daten Elektrische-Lenkung	данные электроусилителя
+Anforderung Drehmoment Kurbelwelle ARS	запрос момента на коленвалу от ARS
+Bedienung Tempomat	управление круиз-контролем
+Daten Funktion HDC	данные функции HDC
+Ist Anzahl Geberflanken Rad	фактическое число импульсов датчика колеса
+Status Fahrlicht	статус ближнего света
+Bremsassistent Frontraumuberwachung	тормозной ассистент, контроль пространства впереди
+Dimmung	затемнение
+Status Giermomentverteilung	статус распределения момента рыскания
+Status System Parken	статус системы парковки
+Status Schneekette	статус цепей противоскольжения
+Qualifier Service ECBA	квалификатор сервиса ECBA
+Status Reifen RPA	статус шин RPA
+Status Niveauregulierung Fahrzeug	статус регулировки уровня кузова
+Elektrischer Fehler	электрическая неисправность
+Rauschuberwachung	контроль шума
+Anforderung Differenz Bremsmoment Giermomentverteilung	запрос разности тормозных моментов для рыскания
+Daten Getriebestrang Antrieb	данные трансмиссии привода
+Meldung vom CBS-Teilnehmer	сообщение от участника CBS
+Sender FEM	отправитель FEM
+Anzeige Langsdynamikmanagement #	индикация управления продольной динамикой #
+Schnittstelle FEM	интерфейс FEM
+Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke	тестовая запись в памяти ошибок компонентов
+Relais Offnen	реле размыкания
+Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse	залипание реле, предохранитель неисправен или КЗ на массу
+Relais Schliessen	реле замыкания
+Kurzschluss nach Ubatt oder Relaiskleber	КЗ на Ubatt или залипание реле
+Hallelement defekt oder Leitungsunterbrechung	датчик Холла неисправен или обрыв цепи
+Taster haengt	кнопка залипла
+Start-Stopp-Taster Sensor SSTB	кнопка Start-Stop, датчик SSTB
+Start-Stopp-Taster Sensor SSTA	кнопка Start-Stop, датчик SSTA
+KL#F-Relais-Vorne	реле KL#F переднее
+Interne Sicherung # defekt	внутренний предохранитель # неисправен
+Treiber KL#B#	драйвер KL#B#
+Treiber KL#N#	драйвер KL#N#
+Antenne Innenraum vorn	антенна салона передняя
+Antenne Fahrertur oder -seite	антенна двери или стороны водителя
+Antenne Beifahrertur oder -seite	антенна двери или стороны пассажира
+Antenne Innenraum hinten	антенна салона задняя
+Antenne Kofferraum links	антенна багажника левая
+Kurzschluss DATA-Leitung nach Masse	КЗ линии DATA на массу
+Unzulassiger Stromwert auf Entriegeln-Leitung	недопустимый ток в линии отпирания
+Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung	проверка линии отпирания относительно DATA
+Motorhaubenkontakt	контакт капота
+Kurzschluss nach Batteriespannung oder Relaiskleber	КЗ на напряжение АКБ или залипание реле
+Relais oder Sicherung	реле или предохранитель
+Antrieb	привод
+Schaltpaddles	подрулевые лепестки
+Navigation System Information	информация навигационной системы
+Motor Mischluft oder Mischluft links	мотор смесительной заслонки или левой
+Externes Klimabedienfeld	внешний пульт климата
+Kompressor	компрессор
+Vorn links	спереди слева
+Spannungsversorgung messen grosser Maximum	измеренное питание выше максимума
+Spannungsversorgung messen kleiner Minimum	измеренное питание ниже минимума
+Vorn rechts	спереди справа
+Hinten links	сзади слева
+Hinten rechts	сзади справа
+Sport	Sport
+Komfort	Comfort
+Dynamic Traction Control Taster	кнопка DTC
+Deaktivierung Handtaschen Funktion	отключение функции «сумочка»
+Lenkwinkel effektiv	эффективный угол руля
+Diversitares Rechnen	диверсифицированный расчёт
+ausserhalb Spezifikation	вне спецификации
+Vertikalbeschleunigung	вертикальное ускорение
+Sensor Daten Frontraumuberwachung	данные датчика контроля пространства впереди
+Bedienung Fahrwerk	управление подвеской
+Status Bedienelement Bremsassistent	статус кнопки тормозного ассистента
+Status Parametrisierung I-Brake	статус параметров I-Brake
+Status Helligkeit Umgebung	статус освещённости
+Anfrage Aktivierung Funktion Parken	запрос активации функции парковки
+Status System Parken #	статус системы парковки #
+Systemstatus Elektrisches Fahrzeug Antrieb	статус системы электропривода
+Lampenzustand	состояние ламп
+Sender	отправитель
+Status Objektdaten KAFAS	статус данных объектов KAFAS
+Soll Vibration Lenkrad Warnung Fahrspurverlassen	заданная вибрация руля, предупреждение о сходе с полосы
+Wankmoment Fahrzeug	момент крена
+Warnung Fahrspurwechsel	предупреждение о смене полосы
+Status Frontraumuberwachung	статус контроля пространства впереди
+PreCrash Erkennung SF-CAN	распознавание PreCrash SF-CAN
+Kamera Frontraumuberwachung	камера контроля пространства впереди
+Verteilergetriebe	раздаточная коробка
+Anfahrerkennung fehlerhaft	ошибка распознавания трогания
+EEPROM Fehler	ошибка EEPROM
+Drehrichtung	направление вращения
+Unplausibilitat bei ABS-Regelung	неправдоподобность при работе ABS
+Fehlender Zahn	отсутствует зуб
+Hauptzylinder	главный цилиндр
+Bremsbelagsensor	датчик износа колодок
+Falscher Sensortyp	неверный тип датчика
+Plausi gegen Radgeschwindigkeit	проверка по скорости колёс
+unerwarteter Signalsprung	неожиданный скачок сигнала
+Sender JBE	отправитель JBE
+Status Motor-Start-Stopp-Automatik	статус автостопа
+Sender SME	отправитель SME
+Anzeige Fahrerassistenzsystem	индикация систем помощи водителю
+Sender AE	отправитель AE
+Schnittstelle SME	интерфейс SME
+Schnittstelle AE	интерфейс AE
+fehlende Ausgangsspannung	нет выходного напряжения
+Lenkstock Blinker	подрулевой переключатель поворотников
+fehlender LIN-Slave	отсутствует LIN-устройство
+falsche Variante	неверный вариант
+Lenkradvibration	вибрация руля
+Steuergerat ist nicht codiert	блок управления не закодирован
+Fehler Motorstart bei Anlasserbetrieb	ошибка пуска двигателя при работе стартера
+Antenne Stossfanger hinten	антенна заднего бампера
+Turkontakt Fahrertur	контакт двери водителя
+Turkontakt Beifahrertur	контакт двери пассажира
+Turkontakt Fahrertur hinten	контакт задней двери водителя
+Turkontakt Beifahrertur hinten	контакт задней двери пассажира
+Unplausibles Verhalten Blinkfunktion	неправдоподобная работа поворотников
+Scheinwerferreinigungsanlage	омыватель фар
+AUC-Sensor	датчик AUC
+Bedieneinheit Licht	блок управления светом
+Elektrochrom	электрохром
+Kodierdaten fehlerhaft	ошибочные данные кодирования
+Leitung Hupe	линия звукового сигнала
+Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke	тестовая запись в памяти сетевых ошибок
+falsche Variante verbaut	установлен неверный вариант
+Flexray-Botschaft	сообщение FlexRay
+Status Notruf	статус экстренного вызова
+Status Motor Start Auto	статус автозапуска двигателя
+Status Cabrio Dach	статус крыши кабриолета
+Status Klima Standfunktionen	статус функций климата на стоянке
+Motor Entfrostung oder Zentralantrieb	мотор обдува стекла или центральный привод
+Motor Mischluft rechts	мотор смесительной заслонки правой
+Motor Beluftung-Fussraum links	мотор обдува ног левый
+Motor Beluftung-Fussraum rechts	мотор обдува ног правый
+Motor Schichtung vorn links	мотор расслоения спереди слева
+Motor Schichtung vorn rechts	мотор расслоения спереди справа
+Motor Temperatur-Luftmenge hinten	мотор температуры и количества воздуха сзади
+Motor Umluft	мотор рециркуляции
+Sicherheitsabschaltung	защитное отключение
+HC Koordinator Haptik	HC-координатор тактильной обратной связи
+Fehleramplitude aufgrund Fehlerverdacht	амплитуда ошибки из-за подозрения
+Rollrate	скорость крена
+Diversitaeres Rechnen HL-Software	диверсифицированный расчёт ПО HL
+Signalqualitaet ungenuegend	недостаточное качество сигнала
+Nickrate	скорость тангажа
+Steuergerat intern Software Datenubergabe vom Startup-Block	внутренняя передача данных ПО от блока запуска
+Konfiguration DSC	конфигурация DSC
+Abstandsmeldung PDC Hinten	сигнал расстояния PDC сзади
+Fahrzeugtyp	тип автомобиля
+Status Funkschlussel	статус радиоключа
+Night-Vision Frontraumuberwachung	ночное видение, контроль пространства впереди
+Abstandsmeldung PDC Vorne	сигнал расстояния PDC спереди
+GPS Rohdaten	сырые данные GPS
+Abstand Meldung Sensor Seite Vorne	сигнал расстояния бокового датчика спереди
+Lenkwinkel Fahrer Diagnose	диагностика угла руля
+Navigationsgraph Fahrspur	навигационный граф полосы
+PIA Transaktion	транзакция PIA
+Status Anzeige Kombi	статус индикации KOMBI
+Status Anzeige Warnung Fahrspurwechsel	статус индикации предупреждения о смене полосы
+Status Bedienelement Warnung Fahrspurverlassen	статус кнопки предупреждения о сходе с полосы
+Status Bedienelement Warnung Fahrspurwechsel	статус кнопки предупреждения о смене полосы
+Ubereinstimmung Navigationsgraph	соответствие навигационного графа
+Anteil Wankmoment Stabilisierung	доля момента крена, стабилизация
+PIA_Dienst	сервис PIA
+Vorgabe Leistung Elektrisch	задание электрической мощности
+Parken Querfuhrung Umgebung	парковка, поперечное управление, окружение
+Anzeige Schalter Fahrdynamik Technik Erleben	индикация переключателя режимов движения
+Navigationsgraph Karten Daten	навигационный граф, картографические данные
+Vorgabe Parametrisierung Night-Vision I-Brake ID	задание параметров Night-Vision I-Brake
+Langsbeschleunigung	продольное ускорение
+Querbeschleunigung	поперечное ускорение
+Automatik Hold	Auto Hold
+Ist Lenkwinkel VA Rad	фактический угол колёс передней оси
+Offsetfehler	ошибка смещения
+Conti	Conti
+Giergeschwindigkeit	скорость рыскания
+Daten Fahrdynamiksensor Erweitert	расширенные данные датчика динамики
+Schnittstelle ICM	интерфейс ICM
+Bedarfsorientierten Service Ruckstellung	сброс сервиса по потребности
+Bedarfsorientierten Service Ruckstellung #	сброс сервиса по потребности #
+Eigenlenkverhalten Fahrzeug	поворачиваемость автомобиля
+Fehlerspeicher Bordnetz Spannung	память ошибок напряжения бортовой сети
+Status ZFM	статус ZFM
+Soll Anteil Steuerung Lenkung	заданная доля управления рулём
+Daten Einspurmodell Fahrdynamik	данные однопутной модели динамики
+Sender VTG	отправитель VTG
+Lenkwinkel Offset	смещение угла руля
+Schaltpunktanzeige abgeschaltet	индикатор переключения отключён
+Kurzschluss zur Versorgungsspannung	КЗ на напряжение питания
+Sender CAS	отправитель CAS
+Anzeige Langsdynamikmanagement	индикация управления продольной динамикой
+Sender KAFAS	отправитель KAFAS
+Anzeige Check-Control Bypass EMF	индикация Check-Control обход EMF
+Sender EMF	отправитель EMF
+Status Verbrauch Kraftstoff Motor	статус расхода топлива
+Anzeige Check-Control Bypass	индикация Check-Control обход
+Konfiguration SPORT-Taster	конфигурация кнопки SPORT
+Wegstrecke Fahrzeug	пробег автомобиля
+Status Sitzlehnenverriegelung Fahrer	статус фиксатора спинки водителя
+Anzeige Checkcontrol Fahrdynamik Koordiniert	индикация Check-Control динамики, согласованная
+Status HUD #	статус HUD #
+Anzeige Zustand Hybrid	индикация состояния гибрида
+ist ausgefallen	отказал
+Anzeige Check-Control Fahrerassistenzsystem	индикация Check-Control систем помощи
+Anzeige Check-Control Parkassistent	индикация Check-Control парковочного ассистента
+Anzeige Checkcontrol Bypass #	индикация Check-Control обход #
+Sender AAG	отправитель AAG
+Status Fahrzeug Klang	статус звука автомобиля
+Steuerung Anzeige M-Systeme	управление индикацией M-систем
+Schnittstelle EGS DKG	интерфейс EGS/DKG

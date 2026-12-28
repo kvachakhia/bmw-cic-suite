@@ -1,0 +1,4 @@
+CFW 86d55c2fa03b35d49d600dfe8455794a15b0340e (0.12.0): include/cicfw/diag.h, include/cicfw/diagc.h,
+src/diag/client.c, src/diag/moip.c, src/diag/net.h and src/diag/diagd.c.
+Only the tests build them, to put the real shared service in front of a simulated car. In the car CFW has them.
+Update by copying again, then the hashes in dependencies.lock.json.

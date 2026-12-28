@@ -1,0 +1,280 @@
+Einschwingen des Reglers fehlgeschlagen	стабилизация регулятора не удалась
+Einspritzabschaltung	отключение впрыска
+Einspritzmengenbegrenzung Ebene #	ограничение подачи топлива, уровень #
+Einspritzung	впрыск
+Einspritzung wird abgeschaltet	впрыск отключается
+Einspritzungsabschaltung	отключение впрыска
+Elektrisches Wastegate	электрический вестгейт
+Elektrolufter	электровентилятор
+Elektromaschine	электромашина
+Empfangsfehler CAS Schnittstelle	ошибка приёма, интерфейс CAS
+Endstufe uberlastet	выходной каскад перегружен
+Energiesparmode aktiv	режим энергосбережения активен
+Erstadaption	первичная адаптация
+Erweiterte Kommunikation	расширенный обмен данными
+Exzenterwellenadaption	адаптация эксцентрикового вала
+Exzenterwinkel falsch	неверный угол эксцентрика
+FA-CAN Bus	шина FA-CAN
+FA-CAN Hardware	аппаратная часть FA-CAN
+Fahrgestellnummer falsch	неверный VIN
+Fahrpedal unplausibel	педаль газа неправдоподобна
+Fahrpedalmodul	модуль педали газа
+Fahrtrichtungswunsch unplausibel	желаемое направление движения неправдоподобно
+Fahrzeuggeschwindigkeit	скорость автомобиля
+Fahrzeugzustand	состояние автомобиля
+Falschluft erkannt	обнаружен подсос воздуха
+Feder offnet nicht	пружина не открывает
+Feder schliesst nicht	пружина не закрывает
+Fehler Bereichsuberprufung	ошибка проверки диапазона
+Fehler erkannt	обнаружена ошибка
+Fehler im Hochvoltsystem	ошибка в высоковольтной системе
+Fehler im Trennrelais oder Kabelbaum oder Zusatzbatterie tiefentladen	ошибка реле разъединения или проводки, либо доп. АКБ глубоко разряжена
+Fehlerfreischaltcodeablage	хранилище кодов разблокировки ошибок
+Fehlerspeichereintrag	запись в памяти ошибок
+Fehlfunktion	неисправность
+Fehlfunktion Speicherzugriff	ошибка доступа к памяти
+Fehlfunktion an Baustein TLE#	неисправность микросхемы TLE#
+Feinleck	малая утечка
+Feinstleck	очень малая утечка
+FlexRay	FlexRay
+FlexRay Bus	шина FlexRay
+FlexRay Controller	контроллер FlexRay
+FlexRay Hardware	аппаратная часть FlexRay
+FlexRay,Botschaft	FlexRay, сообщение
+Framefehler	ошибка кадра
+Fremdstartstutzpunkt	точка прикуривания
+Funktion	функция
+Funktionsfreischaltung	разблокировка функции
+Gemisch zu fett	смесь слишком богатая
+Gemisch zu mager	смесь слишком бедная
+Gemischfeinregelung	точная регулировка смеси
+Gemischregelung	регулировка смеси
+Generator	генератор
+Geschwindigkeit Fahrzeug	скорость автомобиля
+Geschwindigkeit zu hoch	скорость слишком высокая
+Geschwindigkeitssignal unplausibel	сигнал скорости неправдоподобен
+Getriebe	КПП
+Getriebeoltemperatur Wandleraustritt	температура масла КПП на выходе гидротрансформатора
+Gewicht Fahrzeug	масса автомобиля
+Giergeschwindigkeit Fahrzeug	скорость рыскания автомобиля
+Gleichlauffehler zwischen Pedalwertgeber # und Pedalwertgeber #	рассогласование датчиков педали # и #
+Gleichlauffehler zwischen Potentiometer # und #	рассогласование потенциометров # и #
+Grundadaption	базовая адаптация
+HDEV-Endstufen-Baustein #	выходной каскад форсунок HDEV #
+Hardwarefehler	аппаратная ошибка
+Header	заголовок
+Heizelement fehlerhaft	нагревательный элемент неисправен
+Heizung	подогрев
+Hinterachsgetriebe	редуктор задней оси
+Hochspannungsseite	сторона высокого напряжения
+Injektor Zylinder #	форсунка цилиндра #
+Innentemperatursensor	датчик температуры в салоне
+Innenwiderstand zu hoch	внутреннее сопротивление слишком высокое
+Integrierte Anfahrkupplung	встроенная пусковая муфта
+Integrierte elektrische Getriebeolpumpe	встроенный электронасос масла КПП
+Intelligenter Batteriesensor	интеллектуальный датчик АКБ
+Interner Fehler	внутренняя ошибка
+Ist Bremsmoment Summe	фактический суммарный тормозной момент
+Ist Daten E-Motor #	фактические данные электромотора #
+Ist Daten Ladeelektronik	фактические данные зарядной электроники
+Ist Drehzahl Rad	фактические обороты колеса
+Ist Kraft Zahnstange	фактическое усилие на рейке
+Ist Lenkmoment Fahrer Stellglied	фактический момент на руле
+Ist Lenkwinkel Vorderachse	фактический угол поворота передней оси
+Ist-Radmoment unplausibel	фактический момент на колёсах неправдоподобен
+Kaltstart	холодный пуск
+Katalysator	катализатор
+Kein Raddrehzahlsignal erhalten	нет сигнала скорости колеса
+Kennfeldthermostat	термостат с электроподогревом
+Kilometerstand	пробег
+Kleinstmengenadaption	адаптация минимальной подачи
+Klemme #N_#	клемма #N_#
+Klemme #_#	клемма #_#
+Klemmen	клеммы
+Klopfregelung	регулировка детонации
+Klopfsensor	датчик детонации
+Klopfsensor #	датчик детонации #
+Kodierung	кодирование
+Kodierung fehlt	кодирование отсутствует
+Kodierung oder Programmstand falsch	неверное кодирование или версия ПО
+Kommunikation	связь
+Kommunikation Einschlafkoordinator	связь с координатором засыпания
+Kommunikationsfehler	ошибка связи
+Kommunikationsfehler nach FlexRay Wake-up	ошибка связи после пробуждения FlexRay
+Kompatibilitat	совместимость
+Konfiguration Schalter Fahrdynamik	конфигурация переключателя режимов движения
+Konfiguration Schalter Fahrdynamik #	конфигурация переключателя режимов движения #
+Kraftstoff-Fullstandsgeber	датчик уровня топлива
+Kraftstoffhochdruck	высокое давление топлива
+Kraftstoffhochdruck bei Freigabe der Einspritzung	высокое давление топлива при разрешении впрыска
+Kraftstoffhochdruck bei oder nach Freigabe der Einspritzung	высокое давление топлива при или после разрешения впрыска
+Kraftstoffhochdruck nach Freigabe der Einspritzung	высокое давление топлива после разрешения впрыска
+Kuhlerjalousie	жалюзи радиатора
+Kuhlmitteldurchflussmenge nicht erreicht	расход ОЖ не достигнут
+Kuhlmittelpumpe Temperaturschwelle # uberschritten	помпа ОЖ, превышен температурный порог #
+Kuhlmitteltemperatursensor	датчик температуры ОЖ
+Kuhlmittelverlust durch Kuhlmittelpumpe erkannt	помпа ОЖ обнаружила потерю жидкости
+Kupplung	сцепление
+Kupplung geschadigt	сцепление повреждено
+Kupplung leicht geschadigt	сцепление слегка повреждено
+Kupplung stark geschadigt	сцепление сильно повреждено
+Kupplungsschalter	выключатель сцепления
+Kupplungstemperatur	температура сцепления
+Kurbelwellensensor	датчик коленвала
+Kurzschluss	короткое замыкание
+Kurzschluss Hochspannungsseite nach Niederspannungsseite	КЗ стороны высокого напряжения на сторону низкого
+Kurzschluss nach Masse	КЗ на массу
+Kurzschluss nach Plus	КЗ на плюс
+Kurzschluss nach Plus oder Masse	КЗ на плюс или массу
+Kurzschluss oder Leitungsunterbrechung	КЗ или обрыв цепи
+LIN Bus	шина LIN
+Ladedruck	давление наддува
+Ladedruck zu hoch	давление наддува слишком высокое
+Ladedruck zu niedrig	давление наддува слишком низкое
+Ladedruckregelung	регулировка наддува
+Ladedrucksensor	датчик давления наддува
+Ladeeinheit fur Zusatzbatterie	зарядное устройство доп. АКБ
+Ladeeinheit fur Zustarteinrichtung	зарядное устройство системы запуска
+Ladelufttemperatur	температура наддувочного воздуха
+Ladelufttemperatursensor	датчик температуры наддувочного воздуха
+Lambda-Sollwert	заданное значение лямбды
+Lambdasonde nach Katalysator	лямбда-зонд после катализатора
+Lambdasonde vor Katalysator	лямбда-зонд до катализатора
+Lambdasondenbeheizung nach Katalysator	подогрев лямбда-зонда после катализатора
+Lambdasondenbeheizung vor Katalysator	подогрев лямбда-зонда до катализатора
+Langsbeschleunigung Schwerpunkt	продольное ускорение
+Langzeitqualitatsspeicher	долговременная память качества
+Leckage grosser #,# mm	утечка больше #,# мм
+Leerlaufdrehzahl zu lange zu hoch	обороты ХХ слишком долго высокие
+Leerlaufregelung	регулировка ХХ
+Leistungserhohung	повышение мощности
+Leitung vom CAS	линия от CAS
+Leitungsuberwachung fehlerhaft	ошибка контроля линии
+Leitungsunterbrechung	обрыв цепи
+Leitungsunterbrechung Standby-Schalter	обрыв цепи выключателя ожидания
+Loschen EEPROM fehlerhaft	ошибка стирания EEPROM
+Lufter defekt!	вентилятор неисправен!
+Lufterfehler mit Motorfunktionseinschrankung	ошибка вентилятора с ограничением работы двигателя
+Lufterfehler mit potentieller Gefahrdung fur den Lufter	ошибка вентилятора с риском его повреждения
+Luftmasse	масса воздуха
+Luftmasse zu hoch	масса воздуха слишком велика
+Luftmasse zu niedrig	масса воздуха слишком мала
+Luftmassenmesser	расходомер воздуха
+Luftmengenabgleich	коррекция количества воздуха
+MSA deaktiviert	MSA отключена
+MSA-Uberwachung	контроль MSA
+Manipulationsschutz	защита от вмешательства
+Masse	масса
+Mechanik	механика
+Meldung von EME	сообщение от EME
+Mengensteuerventil	клапан дозирования топлива
+Messwert	измеренное значение
+Mindestgeschwindigkeit im Schub unplausibel	минимальная скорость в режиме принудительного ХХ неправдоподобна
+Mindestgeschwindigkeit unter Last unplausibel	минимальная скорость под нагрузкой неправдоподобна
+Moglichkeit Motorstart Motorstop. #x#EC	возможность пуска/остановки двигателя. #x#EC
+Moment Drehzahlregler	момент регулятора оборотов
+Momentenanforderung unplausibel	запрос момента неправдоподобен
+Momentenvergleich	сравнение моментов
+Montage fehlerhaft	неправильный монтаж
+Montagemode	режим монтажа
+Motor uberhitzt! Vorsichtig halten	двигатель перегрет! Осторожно остановитесь
+Motor zu heiss! Gemassigt fahren	двигатель горячий! Двигайтесь умеренно
+Motor-Kuhlmittelpumpe	помпа ОЖ двигателя
+Motor-Kuhlsystem	система охлаждения двигателя
+Motorabstellzeit	время стоянки двигателя
+Motordrehmomentbegrenzung	ограничение момента двигателя
+Motordrehzahlbegrenzung	ограничение оборотов двигателя
+Motorgerausch uber Grenzwert	шум двигателя выше предела
+Motorgerausch unter Grenzwert oder Leitungsunterbrechung	шум двигателя ниже предела или обрыв цепи
+Motorkuhlmitteltemperatur Kuhlerausgang	температура ОЖ на выходе радиатора
+Motorlauf durch EWS gesperrt	работа двигателя заблокирована EWS
+Motorleistung zu hoch	мощность двигателя слишком высокая
+Motorol nachfullen	долейте моторное масло
+Motorol-Druck-Temperatursensor	датчик давления и температуры масла
+Motoroldruck! Vorsichtig anhalten	давление масла! Осторожно остановитесь
+Motoroldruckregelung	регулировка давления масла
+Motoroldruckregelventil	клапан регулировки давления масла
+Motoroldrucksensor	датчик давления масла
+Motorolniveau	уровень моторного масла
+Motorolpumpe	масляный насос
+Motoroltemperatursensor	датчик температуры масла
+Motorstatus unplausibel	статус двигателя неправдоподобен
+Nachlauf	выбег
+Nachricht unplausibel	сообщение неправдоподобно
+Neigung Fahrbahn	уклон дороги
+Netzwerkfehler	ошибка сети
+Niederspannungsseite	сторона низкого напряжения
+Niveau Fehlfunktion	неисправность уровня
+Nockenwelle beim Start nicht in Verriegelungsposition	распредвал при пуске не в положении фиксации
+Nockenwelle klemmt	распредвал заклинило
+Notlauf	аварийный режим
+Notlauf aktiv	аварийный режим активен
+Notlaufmanager	менеджер аварийного режима
+Notluftposition nicht adaptiert	аварийное положение заслонки не адаптировано
+Nullgangsensor	датчик нейтрали
+Offnungsverzugszeit unplausibel gegenuber Defaultwert	задержка открытия неправдоподобна относительно базового значения
+Offnungsverzugszeit unplausibel gegenuber zuletzt gelernten Wert	задержка открытия неправдоподобна относительно последнего обученного
+Olzustandssensor	датчик состояния масла
+Pannendatenspeicher	память данных неисправностей
+Pedalwertgeber	датчик педали
+Pedalwertgeber #	датчик педали #
+Periodendauer ausserhalb gultigem Bereich	период сигнала вне допустимого диапазона
+Periodendauer zu gross	период сигнала слишком велик
+Periodendauer zu niedrig	период сигнала слишком мал
+Plausibilisierung der Gemischkorrekturfaktoren	проверка коэффициентов коррекции смеси
+Plausibilisierung relative Kraftstoffmasse	проверка относительной массы топлива
+Plausibilitat	правдоподобность
+Plausiblisierung Kraftstoffmasse	проверка массы топлива
+Plausiblitat	правдоподобность
+Pointer ungultig	неверный указатель
+Position nicht erreicht	положение не достигнуто
+Positionen zueinander unplausibel	положения неправдоподобны друг относительно друга
+Positionssensor	датчик положения
+Positionssensoren	датчики положения
+Powermanagement	управление энергией
+Programm oder Datenmanipulation erkannt	обнаружено изменение программы или данных
+Prufsumme falsch	неверная контрольная сумма
+Prufsummenfehler	ошибка контрольной суммы
+Pumpenstrom bei Ventilprufung erreicht Grenzwert	ток насоса при проверке клапана достиг предела
+Pumpenstrom zu gross bei Referenzmessung	ток насоса слишком велик при эталонном измерении
+Pumpenstrom zu klein bei Referenzmessung	ток насоса слишком мал при эталонном измерении
+Qualifier Radmomentenschnittstelle unplausibel	квалификатор интерфейса момента колёс неправдоподобен
+Querbeschleunigung Schwerpunkt	поперечное ускорение
+Raddrehzahlsensor hinten	датчик скорости колеса задний
+Raddrehzahlsensor vorn	датчик скорости колеса передний
+Radgeschwindigkeit zu hoch	скорость колеса слишком высокая
+Raildrucksensor	датчик давления в рампе
+Randbedingungen nicht erfullt	граничные условия не выполнены
+Regelfehler	ошибка регулирования
+Regler fur Lambdasonde vor Katalysator defekt	регулятор лямбда-зонда до катализатора неисправен
+Reglerwert ausserhalb gultigem Bereich	значение регулятора вне допустимого диапазона
+Reichweite	запас хода
+Relais Zundung und Injektoren	реле зажигания и форсунок
+Relativzeit	относительное время
+Reset	сброс
+Ruhestromuberwachung	контроль тока покоя
+Ruhestromverletzung	превышение тока покоя
+SPI-Kommunikation fehlerhaft	ошибка связи SPI
+SPI-Kommunikation gestort	связь SPI нарушена
+SPI-Kommunikation unplausibel	связь SPI неправдоподобна
+Sammelfehler	сводная ошибка
+Saugrohr	впускной коллектор
+Schlafbereitschaft Global FZM	готовность ко сну, глобально FZM
+Schlechtwegstreckenerkennung	распознавание плохой дороги
+Schleppmoment unplausibel	момент сопротивления неправдоподобен
+Schnittstelle EWS-DME	интерфейс EWS-DME
+Schreiben EEPROM fehlerhaft	ошибка записи EEPROM
+Schreibfehler	ошибка записи
+Schreibfehler Secret Key	ошибка записи секретного ключа
+Schubumluftventil	перепускной клапан наддува
+Senden fehlgeschlagen	отправка не удалась
+Sendepuffer voll	буфер отправки заполнен
+Sender EME	отправитель EME
+Sender Kombi	отправитель KOMBI
+Sicherheitsfunktion	функция безопасности
+Sicherungsrelais Elektrolufter	реле предохранителя электровентилятора
+Signal	сигнал
+Signal fehlt	сигнал отсутствует
+Signal festliegend auf Fett	сигнал застрял на «богато»
+Signal festliegend auf Mager	сигнал застрял на «бедно»
+Signal und elektrisch	сигнал и электрика

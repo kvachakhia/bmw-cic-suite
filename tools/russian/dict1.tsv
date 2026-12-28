@@ -1,0 +1,183 @@
+# FehlerOrt nicht bedatet	# место ошибки не задано
+#. Einleitestelle	#-я точка ввода
+#. Umweltbedingungssatz nach Zeitverzogerung	#-й набор условий после задержки
+A- und FA-CAN	A- и FA-CAN
+A-CAN Bus	шина A-CAN
+AD-Wandler Leerlauftestimpulsprufung	АЦП, проверка тестового импульса ХХ
+AD-Wandler Testspannungsprufung	АЦП, проверка тестового напряжения
+Abbruch Prufung	проверка прервана
+Abbruch wegen Stromschwankungen bei Referenzmessung	прервано из-за колебаний тока при эталонном измерении
+Abgas nach Katalysator zu fett	выхлоп после катализатора слишком богатый
+Abgas nach Katalysator zu mager	выхлоп после катализатора слишком бедный
+Abgasklappe	заслонка выхлопа
+Abschaltpfad-Test durch Uberwachungsmodul	тест цепи отключения модулем контроля
+Abschaltung	отключение
+Abschaltung Kuhlmittelpumpe wegen Blockierung	отключение помпы ОЖ из-за блокировки
+Abschaltung Kuhlmittelpumpe wegen Uberspannung	отключение помпы ОЖ из-за перенапряжения
+Abschaltung Kuhlmittelpumpe wegen Ubertemperatur	отключение помпы ОЖ из-за перегрева
+Abschaltung System	отключение системы
+Abschaltung im Fahrbetrieb	отключение во время движения
+Absolutdruck Saugrohr	абсолютное давление во впуске
+Absolutdruck zu gross	абсолютное давление слишком высокое
+Absolutdruck zu niedrig	абсолютное давление слишком низкое
+Absolutdrucksensor	датчик абсолютного давления
+Abweichung zwischen Verbrauch und Fullstandsanderung	расхождение расхода и изменения уровня
+Adaption	адаптация
+Adaptionswert ausserhalb gultigem Bereich	значение адаптации вне допустимого диапазона
+Adresse ungultig	неверный адрес
+Aktives Motorlager	активная опора двигателя
+Aliveprufung	проверка Alive
+Analog-Digital-Wandler defekt	АЦП неисправен
+Anforderung Aktivierung Leerlaufregelung Verbrennungsmotor von Steuergerat Elektromaschine	запрос регулировки ХХ ДВС от блока электромашины
+Anforderung Deaktivierung Anzeige verbrennungsmotorischen Reichweite von Steuergerat Elektromaschine	запрос отключения индикации запаса хода ДВС от блока электромашины
+Anforderung Deaktivierung MSA mit Check-Control-Meldung vonSteuergerat Elektromaschine	запрос отключения MSA с сообщением Check-Control от блока электромашины
+Anforderung Deaktivierung MSA mit Verbrennungsmotor Einschaltaufforderer von Steuergerat Elektromaschine	запрос отключения MSA с запросом пуска ДВС от блока электромашины
+Anforderung Deaktivierung MSA mit Verbrennungsmotor Enschaltaufforderer und Check-Control-Meldung von Steuergerat Elektromaschine	запрос отключения MSA с запросом пуска ДВС и Check-Control от блока электромашины
+Anforderung Deaktivierung MSA von Steuergerat Elektromaschine	запрос отключения MSA от блока электромашины
+Anforderung Deaktivierung Starteinrichtung Elektromaschine von Steuergerat Elektromaschine	запрос отключения стартера электромашины
+Anforderung Deaktivierung Zustarteinrichtung von Steuergerat Elektromaschine	запрос отключения устройства запуска от блока электромашины
+Anforderung Drehmoment Kurbelwelle Fahrdynamik	запрос момента на коленвалу, динамика движения
+Anforderung Drehmoment Kurbelwelle Getriebe	запрос момента на коленвалу от КПП
+Anforderung Drehmoment Kurbelwelle Getriebe #	запрос момента на коленвалу от КПП #
+Anforderung Fahrbereitschaft Aufheben von Steuergerat Elektromaschine	запрос снятия готовности к движению от блока электромашины
+Anforderung Klimaanlage	запрос кондиционера
+Anforderung Leerlaufdrehzahlanhebung von Steuergerat Elektromaschine	запрос повышения оборотов ХХ от блока электромашины
+Anforderung Leistung Elektrisch EPS	запрос электрической мощности EPS
+Anforderung Neutralschaltung von EGS	запрос нейтрали от EGS
+Anforderung Nullstromregelung von Steuergerat Elektromaschine	запрос регулировки нулевого тока от блока электромашины
+Anforderung Radmoment Antriebsstrang Summe Rekuperation	запрос суммарного момента на колёсах, рекуперация
+Anforderung Radmoment Antriebstrang Summe FAS	запрос суммарного момента на колёсах, FAS
+Anforderung Radmoment Antriebstrang Summe Stabilisierung	запрос суммарного момента на колёсах, стабилизация
+Anforderung Standby von Steuergerat Elektromaschine	запрос режима ожидания от блока электромашины
+Anforderung Verbrennungsmotor Abschaltverhinderer von Steuergerat Elektromaschine	запрос запрета остановки ДВС от блока электромашины
+Anforderung Verbrennungsmotor Einschaltaufforderer von Steuergerat Elektromaschine	запрос пуска ДВС от блока электромашины
+Anforderung Verbrennungsmotor Einschaltverhinderer von Steuergerat Elektromaschine	запрос запрета пуска ДВС от блока электромашины
+Anforderung Verbrennungsmotor MSA Abschaltaufforderer von Steuergerat Elektromaschine	запрос остановки ДВС MSA от блока электромашины
+Anforderung Verbrennungsmotor Momentreduktion Stufe # von Steuergerat Elektromaschine	запрос снижения момента ДВС, ступень #, от блока электромашины
+Anforderung elektrischer Notlauf von EGS	запрос электрического аварийного режима от EGS
+Ansaugluftsystem	система впуска воздуха
+Anschlag nicht gelernt	упор не обучен
+Anschlag nicht gelernt wegen Umweltbedingungen	упор не обучен из-за внешних условий
+Anschlag-Lernen	обучение упора
+Anschlagposition	положение упора
+Ansteuerung	управление
+Ansteuerung Drosselklappe	управление дроссельной заслонкой
+Ansteuerung Mengensteuerventil	управление клапаном дозирования топлива
+Ansteuerung Phase U	управление фазой U
+Ansteuerung Phase V	управление фазой V
+Ansteuerung Phase W	управление фазой W
+Ansteuerung Valvetronic	управление Valvetronic
+Antrieb gemassigt fahren	привод: двигайтесь умеренно
+Antrieb! Vorsichtig anhalten	привод! Осторожно остановитесь
+Antrieb! Weiterfahrt nicht moglich	привод! Дальнейшее движение невозможно
+Antriebstrangubersetzungsverhaltnis unplausibel	передаточное число трансмиссии неправдоподобно
+Antwort unplausibel	ответ неправдоподобен
+Antwort-Kommunikation	обмен ответами
+Anzahl MSA-Reflexstarts uberschritten	превышено число рефлекторных пусков MSA
+Anzahl Motorstarts uberschritten	превышено число пусков двигателя
+Anzeige Drehzahl Motor Dynamisierung	индикация оборотов, динамизация
+Applikation ungultig	неверная калибровка
+Applikation zur Laufzeit geandert	калибровка изменена во время работы
+Applikationsparameter ungultig	неверные параметры калибровки
+Arbeitsbereich	рабочий диапазон
+Ausassnockenwellensensor	датчик выпускного распредвала
+Ausgabe von Ersatzwert	выдано замещающее значение
+Auslass	выпуск
+Auslassnockenwelle	выпускной распредвал
+Auslassnockenwellensensor	датчик выпускного распредвала
+Aussentemperatur	наружная температура
+Aussentemperatur grosser als Modelltemperatur	наружная температура выше расчётной
+Aussentemperatur kleiner als Modelltemperatur	наружная температура ниже расчётной
+Aussentemperatursensor	датчик наружной температуры
+Bankausfall oder Motorausfall	отказ ряда цилиндров или двигателя
+Batterie	АКБ
+Batterie OK	АКБ в норме
+Batterie auf Transport entladen	АКБ разряжена при транспортировке
+Batterie auf Transport geschadigt	АКБ повреждена при транспортировке
+Batterie laden	зарядите АКБ
+Batteriedefekt	неисправность АКБ
+Batterieladeeinheit	зарядное устройство АКБ
+Batterieloser Betrieb	работа без АКБ
+Batteriespannung zu niedrig	напряжение АКБ слишком низкое
+Batterieuberwachung	контроль АКБ
+Batteriezustandserkennung	определение состояния АКБ
+Bauteileschutz	защита компонентов
+Bedienung Taster Elektrisches Fahrzeug	кнопка электромобиля
+Bereichsuberprufung Abweichung zu Urlernen	проверка диапазона, отклонение от первичного обучения
+Betriebsart Drehzahl Drehmoment Hybrid	режим обороты/момент, гибрид
+Betriebsbereitschaft	готовность к работе
+Bordnetz	бортовая сеть
+Bordnetzspannung	напряжение бортовой сети
+Botschaft	сообщение
+Botschaft EWS-DME	сообщение EWS-DME
+Botschaft EWS-DME fehlerhaft	сообщение EWS-DME ошибочно
+Botschaften	сообщения
+Bremslichtschalter	выключатель стоп-сигнала
+Bremsunterdrucksensor	датчик разрежения тормозов
+Brenndauer ausserhalb Toleranz	длительность горения вне допуска
+Brenndauer zu kurz	длительность горения слишком мала
+Bus-Fehler	ошибка шины
+CAN Timeout	тайм-аут CAN
+CAN Wert unplausibel	значение CAN неправдоподобно
+CAN-Botschaft fehlerhaft	сообщение CAN ошибочно
+CBS-Client	клиент CBS
+Check-Control-Meldung	сообщение Check-Control
+DME-Hauptrelais	главное реле DME
+DMTL-Leckdiagnosepumpe	насос диагностики утечек DMTL
+DMTL-Magnetventil	электромагнитный клапан DMTL
+Daten Antrieb Elektrisch	данные электропривода
+Daten Anzeige Getriebestrang	данные индикации трансмиссии
+Daten Getriebestrang	данные трансмиссии
+Daten Hybrid	данные гибрида
+Daten Zusatzbatterie	данные доп. АКБ
+Daten unplausibel	данные неправдоподобны
+Datum	дата
+Diagnose OBD #	диагностика OBD #
+Diagnose OBD Getriebe	диагностика OBD КПП
+Diagnose OBD Hybrid #	диагностика OBD гибрид #
+Diagnose OBD Motorsteuerung Elektrisch	диагностика OBD электрического управления двигателем
+Dienste	сервисы
+Differenzdruck zu niedrig	перепад давления слишком мал
+Differenzdrucksensor	датчик перепада давления
+Doppelfehler	двойная ошибка
+Drehmoment Getriebe Hybrid	момент КПП, гибрид
+Drehrichtung unplausibel	направление вращения неправдоподобно
+Drehzahl Hinterachse unplausibel	обороты задней оси неправдоподобны
+Drehzahl Kuhlmittelpumpe ausserhalb der Toleranz	обороты помпы ОЖ вне допуска
+Drehzahl unplausibel	обороты неправдоподобны
+Drehzahl zu hoch	обороты слишком высокие
+Drehzahl zu niedrig	обороты слишком низкие
+Drehzahl! Herunterschalten	обороты! Переключитесь вниз
+Drehzahl_Getriebestrang_Abtrieb	обороты выходного вала КПП
+Drehzahl_Getriebestrang_Turbine	обороты турбины КПП
+Drehzahlanhebung aufgrund niedrigem Ladezustand	повышение оборотов из-за низкого заряда
+Drehzahlbegrenzung bei stehendem Fahrzeug	ограничение оборотов на стоящем авто
+Drehzahlgeber	датчик оборотов
+Drosselklappe	дроссельная заслонка
+Drosselklappenpotenziometer	потенциометр дроссельной заслонки
+Drosselklappenpotenziometer #	потенциометр дроссельной заслонки #
+Drosselklappenpotenziometer # und #	потенциометры дроссельной заслонки # и #
+Drosselklappenwinkel	угол дроссельной заслонки
+Druck unplausibel	давление неправдоподобно
+Druck vor Motorstart zu hoch	давление до пуска двигателя слишком высокое
+Druck vor Motorstart zu niedrig	давление до пуска двигателя слишком низкое
+Druck zu hoch	давление слишком высокое
+Druck zu hoch vor Motorstart	давление слишком высокое до пуска двигателя
+Druck zu niedrig	давление слишком низкое
+Druck zu niedrig im Hochdrucksystem	давление слишком низкое в системе высокого давления
+Druck zu niedrig vor Motorstart	давление слишком низкое до пуска двигателя
+Druckaufbau gesperrt	нарастание давления заблокировано
+Druckschalter	датчик-выключатель давления
+Druckschwankungen	колебания давления
+Dynamik	динамика
+EAC Sensor	датчик EAC
+EEPROM Lesen fehlerhaft	ошибка чтения EEPROM
+EWS Manipulationsschutz	защита EWS от вмешательства
+EWS-Daten	данные EWS
+EWS-Manipulationsschutz	защита EWS от вмешательства
+Eigendiagnose	самодиагностика
+Eigendiagnose Stufe #	самодиагностика, ступень #
+Einheiten BN#	блоки BN#
+Einlass	впуск
+Einlassnockenwelle	впускной распредвал
+Einlassnockenwellensensor	датчик впускного распредвала

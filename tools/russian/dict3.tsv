@@ -1,0 +1,283 @@
+Signal unplausibel	сигнал неправдоподобен
+Signal unplausibel wegen festhangendem Tankfullstandsgeber	сигнал неправдоподобен из-за заедания датчика уровня топлива
+Signal-Eingang A	сигнальный вход A
+Signal-Eingang B	сигнальный вход B
+Signalanderung	изменение сигнала
+Signalausfall oder ungultiger Signalinhalt	пропадание сигнала или неверное содержимое
+Signale unplausibel	сигналы неправдоподобны
+Signalerkennung	распознавание сигнала
+Signalfehler	ошибка сигнала
+Signalinhalt ungultig	неверное содержимое сигнала
+Signalleitungen	сигнальные линии
+Signalplausibilisierung Fahrpedalmodul oder Pedalwertgeber	проверка сигнала модуля педали газа или датчика педали
+Signaluberwachung	контроль сигнала
+Signaturprufung fehlerhaft	ошибка проверки подписи
+Software-Reset	программный сброс
+Soll Bremsmoment Summe Koordiniert	заданный суммарный тормозной момент
+Soll Daten Getriebe E-Motor #	заданные данные КПП, электромотор #
+Soll Verteilung Langsmoment Vorderachse Hinterachse	заданное распределение момента между осями
+Spannung ausserhalb gultigem Bereich	напряжение вне допустимого диапазона
+Spannung unplausibel	напряжение неправдоподобно
+Spannung zu hoch	напряжение слишком высокое
+Spannung zu niedrig	напряжение слишком низкое
+Spannungsanderung	изменение напряжения
+Spannungsversorgung	электропитание
+Start-	пуск-
+Startaggregat Ritzelstarter	стартер с шестернёй
+Startergenerator	стартер-генератор
+Startposition	стартовое положение
+Startspannungswandler	преобразователь напряжения пуска
+Startsystem	система пуска
+Startup	запуск
+Startverzogerung	задержка пуска
+Status Anhanger	статус прицепа
+Status Antrieb Hybrid	статус гибридного привода
+Status DCDC	статус DCDC
+Status Daten E-Motor #	статус данных электромотора #
+Status Drucktank	статус бака высокого давления
+Status Elektrische Kraftstoffpumpe	статус электробензонасоса
+Status Fahrzeugstillstand	статус неподвижности авто
+Status Fahrzeugstillstand Parkbremse	статус неподвижности, стояночный тормоз
+Status Gang Ruckwarts	статус задней передачи
+Status Getriebe Hybrid	статус гибридной КПП
+Status Getriebesteuergerat	статус блока КПП
+Status Gurt Kontakt Sitzbelegung	статус ремня и датчика занятости сиденья
+Status Kontakt Handbremse	статус контакта ручника
+Status Kraftschluss Antriebsstrang unplausibel	статус замыкания трансмиссии неправдоподобен
+Status Motorlauf unplausibel	статус работы двигателя неправдоподобен
+Status Schnittstelle Fahrerassistenzsystem unplausibel	статус интерфейса систем помощи водителю неправдоподобен
+Status Stabilisierung DSC	статус стабилизации DSC
+Status Stabilisierung DSC #	статус стабилизации DSC #
+Status Tursensoren Abgesichert	статус датчиков дверей, защищено
+Status Verteilung Langsmoment Vorderachse Hinterachse	статус распределения момента между осями
+Status_Gangwahl_Antrieb	статус выбора передачи
+Status_Schaltung_Aktiv_Getriebe	статус активного переключения КПП
+Status_Welligkeit_FSSP	статус пульсаций FSSP
+Statuswort Radmomentenschnittstelle unplausibel	слово статуса интерфейса момента колёс неправдоподобно
+Steuerung Crashabschaltung elektrische Kraftstoffpumpe	управление аварийным отключением бензонасоса
+Steuerung Diagnose OBD Fahrdynamik	управление диагностикой OBD динамики
+Stop Automatik deaktiviert!	автостоп отключён!
+Stop- Automatik ausgefallen!	автостоп не работает!
+Strom unplausibel	ток неправдоподобен
+Stromanstieg	нарастание тока
+Stufe #	ступень #
+Superklopfen	сверхдетонация
+Superklopfen Zylinder #	сверхдетонация, цилиндр #
+Systemfehler	системная ошибка
+Systemprufung	проверка системы
+Tankdeckel offen	крышка бака открыта
+Tankentluftung	вентиляция бака
+Tankentluftungs- und Spulluftsystem	система вентиляции и продувки бака
+Tankentluftungssystem	система вентиляции бака
+Tankentluftungssystem Absperrventil	запорный клапан вентиляции бака
+Tankentluftungsventil	клапан вентиляции бака
+Tankfullstand	уровень топлива
+Tankfullstand grosser als Tankvolumen	уровень топлива больше объёма бака
+Tankfullstandsignal unplausibel zu hoch	сигнал уровня топлива неправдоподобно высокий
+Tankfullstandssensor	датчик уровня топлива
+Tankleckagemodul	модуль контроля утечек бака
+Tastverhaltnis zu hoch	скважность слишком высокая
+Tastverhaltnis zu niedrig	скважность слишком низкая
+Temperatur	температура
+Temperatur Fehlfunktion	неисправность по температуре
+Temperatur unplausibel	температура неправдоподобна
+Temperatur zu hoch	температура слишком высокая
+Temperatur zu niedrig	температура слишком низкая
+Temperatursensor	датчик температуры
+Temperatursensor Kuhleraustritt	датчик температуры на выходе радиатора
+Tiefentladung	глубокий разряд
+Transport	транспортировка
+Transportmodus aktiv	транспортный режим активен
+Trennkupplung	разъединительная муфта
+Trennkupplungsmoment zu Tragheitsmoment unplausibel	момент муфты относительно момента инерции неправдоподобен
+Tuningschutz	защита от тюнинга
+Typ falsch	неверный тип
+Uberlastung	перегрузка
+Ubersetzung unplausibel	передаточное число неправдоподобно
+Uberspannung	перенапряжение
+Uberspannung erkannt	обнаружено перенапряжение
+Uberspannungserkennung	обнаружение перенапряжения
+Ubertemperatur	перегрев
+Ubertemperatur erkannt	обнаружен перегрев
+Ubertemperatur mit Schadigung Getriebeol erkannt	перегрев с повреждением масла КПП
+Ubertemperatur mit moglicher Schadigung Getriebolkuhlerleitungen erkannt	перегрев с возможным повреждением линий охладителя масла КПП
+Ubertemperatur oder Strom zu hoch	перегрев или слишком большой ток
+Ubertragbares Moment zu niedrig	передаваемый момент слишком мал
+Uberwachung	контроль
+Uberwachung #V Sensor-Versorgung	контроль питания датчиков #В
+Uberwachung #V Sensor-Versorgung #	контроль питания датчиков #В, #
+Uberwachung #V-Versorgung	контроль питания #В
+Uberwachung MSC-Kommunikation	контроль связи MSC
+Uberwachung SPI-Kommunikation	контроль связи SPI
+Uberwachung Sendesignale	контроль передаваемых сигналов
+Uberwachungsmodulfehler	ошибка модуля контроля
+Uhrzeit	время
+Umgebungsdruck	атмосферное давление
+Umgebungsdrucksensor	датчик атмосферного давления
+Unterbrechung Nernstleitung	обрыв линии Нернста
+Unterbrechung Signalleitung	обрыв сигнальной линии
+Unterbrechung virtuelle Masse	обрыв виртуальной массы
+Unterspannung	пониженное напряжение
+Unterspannung erkannt	обнаружено пониженное напряжение
+Urlernen ausserhalb Toleranzen	первичное обучение вне допусков
+VANOS-Magnetventil Auslass	электромагнитный клапан VANOS выпуска
+VANOS-Magnetventil Einlass	электромагнитный клапан VANOS впуска
+Valvetronic	Valvetronic
+Valvetronic System	система Valvetronic
+Valvetronic-Relais	реле Valvetronic
+Valvetronic-Stellmotor	сервомотор Valvetronic
+Variantenkodierung	кодирование варианта
+Variantenuberwachung	контроль варианта
+Verbraucherreduzierung	снижение нагрузки потребителей
+Verbrennungsaussetzer	пропуски зажигания
+Verdacht auf Fehler in der Wastegateansteuerung	подозрение на ошибку управления вестгейтом
+Verdacht auf Undichtigkeit zwischen Turbolader und Einlassventilen	подозрение на негерметичность между турбиной и впускными клапанами
+Verdacht auf offen klemmendes Schubumluftventil	подозрение на заклинивание перепускного клапана в открытом положении
+Vergleich	сравнение
+Verlustmoment unplausibel	момент потерь неправдоподобен
+Version nicht plausibel	версия неправдоподобна
+Versorgung geschaltet durch CAS	питание коммутируется CAS
+Versorgungsspannung	напряжение питания
+Versorgungsspannung Einspritzung	напряжение питания впрыска
+Versorgungsspannung Kuhlmittelpumpe zu niedrig	напряжение питания помпы ОЖ слишком низкое
+Versorgungsspannung Zundung	напряжение питания зажигания
+Versorgungsspannung fehlerhaft	ошибка напряжения питания
+Verstarkung Antriebsstrang unplausibel	усиление трансмиссии неправдоподобно
+Verstellbereich	диапазон регулировки
+Verstellbereich ausserhalb Toleranz	диапазон регулировки вне допуска
+Verstellzeit unplausibel	время регулировки неправдоподобно
+Vorgabe Drehmoment	задание момента
+Vorgabe Drehmoment Betriebsstrategie	задание момента, стратегия работы
+Vorgabe Drehmoment Traktion Langzeit	задание момента, тяга длительная
+Wake-up-Leitung	линия пробуждения
+Warnschwelle Regelabweichung uberschritten	превышен порог предупреждения отклонения регулирования
+Warnschwelle Regelabweichung zu oft uberschritten	порог отклонения регулирования превышен слишком часто
+Warnschwelle Temperatur uberschritten	превышен порог предупреждения температуры
+Warnschwelle Uberlastschutz uberschritten	превышен порог защиты от перегрузки
+Warnschwelle uberschritten	превышен порог предупреждения
+Warnschwellenwert # ohne Schadigung uberschritten	превышен порог предупреждения # без повреждений
+Wastegate	вестгейт
+Wastegate geschlossen	вестгейт закрыт
+Wastegate offen	вестгейт открыт
+Wastegate-Klappe	заслонка вестгейта
+Watchdog-Ausgang	выход сторожевого таймера
+Wert Zeitzahler Kombi zu hoch im Motorlauf	значение счётчика времени KOMBI слишком высокое при работе двигателя
+Wert Zeitzahler Kombi zu hoch im Nachlauf	значение счётчика времени KOMBI слишком высокое в выбеге
+Wert Zeitzahler Kombi zu niedrig im Motorlauf	значение счётчика времени KOMBI слишком низкое при работе двигателя
+Wert Zeitzahler Kombi zu niedrig im Nachlauf	значение счётчика времени KOMBI слишком низкое в выбеге
+Wert zu hoch	значение слишком высокое
+Wert zu niedrig	значение слишком низкое
+Wiederlernen	повторное обучение
+Winkelversatz zur Kurbelwelle ausserhalb Toleranz	угловое смещение относительно коленвала вне допуска
+Wirkungsgrad unterhalb Grenzwert	КПД ниже предела
+ZV und Klappenzustand	ЦЗ и состояние крышек
+Zeit zu kurz in Korrelation zu Motorkuhlmittel-Abkuhlung	время слишком мало относительно остывания ОЖ
+Zeit zu lang in Korrelation zu Motorkuhlmittel-Abkuhlung	время слишком велико относительно остывания ОЖ
+Zeitgeber	таймер
+Zeituberschreitung	превышение времени
+Zeitzahler DME	счётчик времени DME
+Zeitzahler Kombi	счётчик времени KOMBI
+Zundkreis	цепь зажигания
+Zundung	зажигание
+Zundwinkel zu fruh	угол зажигания слишком ранний
+Zundwinkeluberwachung	контроль угла зажигания
+Zundwinkelverstellung im Leerlauf	регулировка угла зажигания на ХХ
+Zundwinkelverstellung in Teillast	регулировка угла зажигания при частичной нагрузке
+Zusatzbatterie defekt	доп. АКБ неисправна
+Zylinder #	цилиндр #
+Zylinder ausgefallen	цилиндр отключён
+Zylindereinspritzabschaltung	отключение впрыска в цилиндр
+Zylinderindividuelle Gemischuberwachung uber Laufunruhe	контроль смеси по цилиндрам по неравномерности работы
+abgasschadigend	ухудшает выхлоп
+abgasschadigend nach Startvorgang	ухудшает выхлоп после пуска
+aktiv	активно
+allgemeiner Synchronisationsverlust	общая потеря синхронизации
+ausserhalb Toleranz	вне допуска
+bei Unterspannung	при пониженном напряжении
+berechnet	расчётное
+dauerhafte Einspritzabschaltung	постоянное отключение впрыска
+deaktiviert	отключено
+defekt	неисправен
+eingeschrankt	ограничено
+elektrisch	электрика
+elektrisch und Plausibilitat	электрика и правдоподобность
+elektrischer Fehler	электрическая неисправность
+elektrischer Notlauf aktiv	электрический аварийный режим активен
+erkannt	обнаружено
+erweiterte Uberwachung Sendesignale	расширенный контроль передаваемых сигналов
+falsch	неверно
+falscher Datensatz	неверный набор данных
+fehlen	отсутствуют
+fehlerhafte Berechnung	ошибочный расчёт
+fehlerhafte Frage-	ошибочный запрос-
+fehlt	отсутствует
+festliegend	застрял
+festliegend auf niedrig	застрял на низком уровне
+gestort	нарушено
+grosse Abweichung	большое отклонение
+im Schub	в режиме принудительного ХХ
+infolge Notlaufanforderung vom EME-Notlaufmanager	по запросу аварийного режима от менеджера EME
+instabil	нестабильно
+intelligenter Batteriesensor	интеллектуальный датчик АКБ
+interner Fehler	внутренняя ошибка
+interner Kommunikationsfehler	внутренняя ошибка связи
+kein Notlaufsignal an Kuhlmittelpumpe	нет сигнала аварийного режима на помпу ОЖ
+kein Startwert programmiert	начальное значение не запрограммировано
+keine Bewegung erkannt	движение не обнаружено
+keine Ruckmeldung	нет обратной связи
+keine Verstellung moglich	регулировка невозможна
+keine verfugbare Speichermoglichkeit	нет доступной памяти
+klemmt	заклинивает
+klemmt dauerhaft	заклинило постоянно
+klemmt geschlossen	заклинило в закрытом положении
+klemmt in unbestromter Stellung	заклинило в обесточенном положении
+klemmt in voll bestromter Stellung	заклинило в положении полного тока
+klemmt kurzzeitig	кратковременно заклинивает
+klemmt offen	заклинило в открытом положении
+koordiniertes Radmoment unplausibel	согласованный момент колёс неправдоподобен
+langsame Reaktion	медленная реакция
+leichter Lufterfehler	лёгкая ошибка вентилятора
+leistungsreduzierter Betrieb	режим пониженной мощности
+links	слева
+maximale Startupzeit uberschritten	превышено максимальное время запуска
+maximaler Oldruck	максимальное давление масла
+maximaler Sektorwechsel erreicht	достигнут максимум смены секторов
+maximales Gesamtmoment uberschritten	превышен максимальный общий момент
+maximales Sollmoment dauerhaft uberschritten	максимальный заданный момент превышен постоянно
+mechanisch	механика
+mechanischer Notlauf aktiv	механический аварийный режим активен
+mehrere Zylinder	несколько цилиндров
+minimaler Oldruck	минимальное давление масла
+minimales Gesamtmoment unterschritten	общий момент ниже минимального
+nicht erfolgt	не выполнено
+nicht gefunden	не найдено
+nicht gegeben	не выполнено
+nicht gelernt	не обучено
+nicht regelbar	не регулируется
+nur zum Test	только для теста
+oben	вверху
+oberer Anschlag nicht erkannt	верхний упор не обнаружен
+oberer Anschlag zu fruh erkannt	верхний упор обнаружен слишком рано
+offnende Federprufung	проверка пружины на открытие
+rechts	справа
+schliessende Federprufung	проверка пружины на закрытие
+schwerer Lufterfehler	серьёзная ошибка вентилятора
+schwergangig	тугой ход
+statisch	статически
+thermischer Uberlastschutz	тепловая защита от перегрузки
+unbekannter Fehlerort	неизвестное место ошибки
+unplausibel	неправдоподобно
+unplausibel zueinander	неправдоподобны друг относительно друга
+unten	внизу
+unterer Anschlag erreicht	нижний упор достигнут
+unterer Anschlag gelernt	нижний упор обучен
+unterer Anschlag nicht erkannt	нижний упор не обнаружен
+unterer Anschlag nicht gelernt	нижний упор не обучен
+verschmutzt oder Luft im Kuhlsystem	загрязнение или воздух в системе охлаждения
+verzogerte Reaktion	замедленная реакция
+von Fett nach Mager	с богатой на бедную
+von Mager nach Fett	с бедной на богатую
+zu haufiger Verstellfehler	слишком частые ошибки регулировки
+zu langsam	слишком медленно
+zu niedrig	слишком низко
+zu schnell	слишком быстро

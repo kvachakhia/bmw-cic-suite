@@ -20,6 +20,23 @@ Everything here is **free and non-commercial**. Do not sell it. See [License](#l
 
 ---
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Live Monitor: Overview (boost, rpm, temperatures, tyres)](screenshots/live-monitor-overview.jpg) | ![Live Monitor: Gauges](screenshots/live-monitor-gauges.jpg) |
+| Live Monitor: Overview (boost, rpm, temperatures, tyres) | Live Monitor: Gauges |
+| ![Live Monitor: 0-100 timer](screenshots/live-monitor-0-100.jpg) | ![Live Monitor: Settings](screenshots/live-monitor-settings.jpg) |
+| Live Monitor: 0-100 timer | Live Monitor: Settings |
+| ![Fault memory: board with 6 groups](screenshots/fault-memory-board.jpg) | ![Fault memory: a group (Body)](screenshots/fault-memory-group.jpg) |
+| Fault memory: board with 6 groups | Fault memory: a group (Body) |
+| ![Fault memory: faults of one unit](screenshots/fault-memory-unit.jpg) | ![Fault memory: fault details](screenshots/fault-memory-detail.jpg) |
+| Fault memory: faults of one unit | Fault memory: fault details |
+
+*Photos from the test car (F30 N20), Fault memory in Russian.*
+
+---
+
 ## Quick install (3 steps)
 
 1. **Download** [CFW-0.12.0-CIC-Suite-usb.zip](https://github.com/kvachakhia/bmw-cic-suite/releases/latest/download/CFW-0.12.0-CIC-Suite-usb.zip) and **extract it** (right click → *Extract All*).
@@ -137,8 +154,29 @@ Put an empty file named `logs_only` into the `CFW\` folder of the flash drive an
 | File | What is in it |
 |---|---|
 | [Releases](https://github.com/kvachakhia/bmw-cic-suite/releases) | The ready USB installer ZIP |
+| `apps/live-monitor/` | Modified source of cic-live-monitor (0.9.1 → 0.9.14) |
+| `apps/bmw-diagnostics/` | Modified source of cic-bmw-diagnostics (0.5.0 → 0.5.4) |
+| `apps/xdrive/` | The changed `plugin.ini` of cic-xdrive (0.8.2 → 0.8.3) |
+| `installer/` | `make_installer.py`, which builds the USB ZIP |
+| `tools/russian/` | Phrase dictionaries and the script that made the Russian fault texts |
+| `NOTICES/` | Licenses and notices of each original project |
 | `LICENSE.md`, `NOTICE.md` | License and required notices |
 | `CHANGES.txt` | What was changed in each app |
+
+## Building
+
+Each app builds with the free SH4 GCC (`gcc-sh4-linux-gnu`) and the CFW SDK (`CFW-sdk.zip` from the CFW v0.12.0 release):
+
+```sh
+export CFW_SDK=/path/to/sdk
+cd apps/live-monitor && python3 tools/build.py               # app package (out/)
+cd apps/live-monitor && python3 tools/build.py --host-test   # UI render tests on the computer
+cd apps/bmw-diagnostics && python3 tools/build.py            # app package (out/)
+cd apps/bmw-diagnostics && python3 tools/run_host_tests.py   # tests
+python3 installer/make_installer.py CFW-0.12.0-usb.zip NOTICES out.zip app1.zip app2.zip ...
+```
+
+---
 
 ## Credits
 

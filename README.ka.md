@@ -20,6 +20,23 @@
 
 ---
 
+## სქრინშოთები
+
+| | |
+|---|---|
+| ![Live Monitor: Overview (boost, ბრუნები, ტემპერატურები, საბურავები)](screenshots/live-monitor-overview.jpg) | ![Live Monitor: Gauges](screenshots/live-monitor-gauges.jpg) |
+| Live Monitor: Overview (boost, ბრუნები, ტემპერატურები, საბურავები) | Live Monitor: Gauges |
+| ![Live Monitor: 0-100 წამზომი](screenshots/live-monitor-0-100.jpg) | ![Live Monitor: პარამეტრები](screenshots/live-monitor-settings.jpg) |
+| Live Monitor: 0-100 წამზომი | Live Monitor: პარამეტრები |
+| ![Fault memory: დაფა 6 ჯგუფით](screenshots/fault-memory-board.jpg) | ![Fault memory: ჯგუფი (ძარა)](screenshots/fault-memory-group.jpg) |
+| Fault memory: დაფა 6 ჯგუფით | Fault memory: ჯგუფი (ძარა) |
+| ![Fault memory: ერთი ბლოკის შეცდომები](screenshots/fault-memory-unit.jpg) | ![Fault memory: შეცდომის დეტალები](screenshots/fault-memory-detail.jpg) |
+| Fault memory: ერთი ბლოკის შეცდომები | Fault memory: შეცდომის დეტალები |
+
+*ფოტოები სატესტო მანქანიდანაა (F30 N20), Fault memory რუსულ ენაზეა.*
+
+---
+
 ## სწრაფი ინსტალაცია (3 ნაბიჯი)
 
 1. **ჩამოტვირთე** [CFW-0.12.0-CIC-Suite-usb.zip](https://github.com/kvachakhia/bmw-cic-suite/releases/latest/download/CFW-0.12.0-CIC-Suite-usb.zip) და **ამოაარქივე** (მარჯვენა ღილაკი → *Extract All*).
@@ -129,6 +146,12 @@
 - ყველა აპი მანქანიდან მხოლოდ **კითხულობს**. Fault memory შეცდომებს **წაშლის** მხოლოდ მაშინ, როცა შენ სთხოვ.
 - მართვისას ეკრანს ნუ უყურებ.
 - იყენებ საკუთარი რისკით. თუ რამე ცუდად წავა, წაშალე ზემოთ აღწერილი წესით.
+
+---
+
+## აწყობა
+
+კოდი `apps/` საქაღალდეშია. რეპოს სტრუქტურა და აწყობის ბრძანებები ინგლისურ [README.md](README.md)-შია.
 
 ---
 
